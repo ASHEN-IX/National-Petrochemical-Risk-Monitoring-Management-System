@@ -1,0 +1,11 @@
+2026-01-08 01:59:07,090 - INFO - Logging started to C:\Users\PC\Downloads\simulation_station_petrochimique - Copie (2)\simulation_station_petrochimique\logs\sensor_1_20260108_015907.log
+2026-01-08 01:59:07,091 - INFO - Simulation start for sensor 1
+2026-01-08 01:59:07,091 - INFO - Capteur 1 = 300
+2026-01-08 01:59:07,592 - INFO - Capteur 1 = 400
+2026-01-08 01:59:07,593 - WARNING - ALERT Capteur 1 = 400
+2026-01-08 01:59:08,595 - INFO - Capteur 1 = 600
+2026-01-08 01:59:08,596 - WARNING - ALERT Capteur 1 = 600
+2026-01-08 01:59:09,598 - INFO - Capteur 1 inactif
+2026-01-08 01:59:10,112 - INFO - Capteur 1 = 700
+2026-01-08 01:59:10,113 - WARNING - ALERT Capteur 1 = 700
+2026-01-08 01:59:11,115 - INFO - Simulation finished for sensor 1

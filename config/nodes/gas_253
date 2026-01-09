@@ -1,0 +1,10 @@
+List of parameters
+------------------------------------------
+device_type:2
+device_id:253
+device_longitude:9.957046508789062
+device_latitude:34.09076727084255
+device_elevation:0.0
+device_radius:10.0
+device_hide:0
+natural_event_file_name:test_event.evt
